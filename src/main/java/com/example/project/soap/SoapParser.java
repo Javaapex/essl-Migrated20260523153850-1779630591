@@ -78,7 +78,7 @@ public class SoapParser {
                     }
                 }
             }
-        } catch (Exception e) {
+        } catch (Exception e) { // TODO: Consider catching specific exception types
             e.printStackTrace();
         }
 
